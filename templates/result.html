@@ -1,0 +1,84 @@
+<!DOCTYPE html>
+<html>
+<head>
+
+<title>Report</title>
+
+<link rel="stylesheet"
+href="{{ url_for('static', filename='style.css') }}">
+
+</head>
+
+<body>
+
+<div class="container">
+
+<h2>Diagnostic Report</h2>
+
+<div class="report
+{% if prediction == 'Uninfected' %}
+success
+{% else %}
+danger
+{% endif %}
+">
+
+<div class="icon">
+
+{% if prediction == "Uninfected" %}
+<span class="green">✔</span>
+{% else %}
+<span class="red">❌</span>
+{% endif %}
+
+</div>
+
+
+<h1
+class="
+{% if prediction == 'Uninfected' %}
+green
+{% else %}
+red
+{% endif %}
+"
+>
+
+{{ prediction }}
+
+</h1>
+
+
+<p>Confidence : {{ confidence }} %</p>
+
+<div class="bar">
+
+<div
+class="progress
+{% if prediction == 'Uninfected' %}
+greenbg
+{% else %}
+redbg
+{% endif %}
+"
+
+style="width: {{ confidence }}%">
+
+</div>
+
+</div>
+
+<br>
+
+<p>Model : Custom CNN v2</p>
+
+<p>Time : {{ time }}</p>
+
+<p>Image Quality : Good</p>
+
+</div>
+
+</div>
+
+</body>
+</html>

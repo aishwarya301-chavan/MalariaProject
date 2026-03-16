@@ -1,0 +1,155 @@
+body{
+background:#0b0f19;
+font-family:Arial;
+color:white;
+margin:0;
+}
+
+/* HEADER */
+
+header{
+display:flex;
+justify-content:space-between;
+padding:20px 40px;
+}
+
+.logo{
+font-size:22px;
+font-weight:bold;
+color:#6aa8ff;
+}
+
+.status{
+color:#7CFF9E;
+}
+
+
+/* HERO */
+
+.hero{
+text-align:center;
+padding:60px 20px;
+}
+
+.hero h1{
+font-size:48px;
+}
+
+.hero span{
+color:#6aa8ff;
+}
+
+.hero p{
+color:#9aa5b1;
+}
+
+.stats{
+display:flex;
+justify-content:center;
+gap:20px;
+margin-top:40px;
+}
+
+.card{
+background:#141b2d;
+padding:25px;
+border-radius:12px;
+width:180px;
+text-align:center;
+}
+
+.card h2{
+color:#6aa8ff;
+}
+
+
+/* UPLOAD */
+
+.upload{
+margin:40px auto;
+width:80%;
+background:#10182b;
+padding:40px;
+border-radius:12px;
+text-align:center;
+}
+
+.upload-box{
+margin-top:20px;
+border:2px dashed #2f3d66;
+padding:60px;
+border-radius:12px;
+}
+
+.icon{
+font-size:40px;
+margin-bottom:10px;
+}
+
+input{
+margin-top:15px;
+}
+
+.analyze-btn{
+margin-top:20px;
+padding:15px 30px;
+font-size:18px;
+border:none;
+border-radius:10px;
+background:linear-gradient(90deg,#5b8cff,#6a5cff);
+color:white;
+cursor:pointer;
+}
+
+
+/* RESULT PAGE */
+
+.container{
+width:750px;
+margin:40px auto;
+}
+
+.report{
+background:#121829;
+padding:30px;
+border-radius:12px;
+margin-top:20px;
+text-align:center;
+}
+
+.success{
+border:2px solid #4CAF50;
+}
+
+.danger{
+border:2px solid red;
+}
+
+.green{
+color:#4CAF50;
+}
+
+.red{
+color:red;
+}
+
+.bar{
+width:100%;
+height:12px;
+background:#333;
+border-radius:6px;
+margin-top:10px;
+}
+
+.progress{
+height:12px;
+border-radius:6px;
+}
+
+.greenbg{
+background:#4CAF50;
+}
+
+.redbg{
+background:red;
+}
